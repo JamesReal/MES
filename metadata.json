@@ -1,0 +1,8 @@
+{
+  "name": "Lever — Smart Manufacturing Value Case Studio",
+  "description": "Smart Manufacturing advisory workbench running a six-step value case playbook from plant MES data and P&L analysis to finance-validated ROI, pilot planning, and post-go-live realization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
